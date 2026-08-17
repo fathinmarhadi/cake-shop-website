@@ -1,0 +1,86 @@
+/* =============================
+    VARIABLES
+================================*/
+:root {
+  --bg--color: #f2e6d8;
+  --title-color: #593e2e;
+  --text-color: #8c5b3e;
+
+  --title-font: "Yesteryear", cursive;
+  --body-font: "Poppins", sans-serif;
+
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+}
+
+/* ==============================
+    RESET
+=================================*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================================
+    GLOBAL
+=================================== */
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--body-font);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-color);
+  background-color: var(--bg--color);
+}
+
+/* ========================================
+   4. TYPOGRAPHY
+======================================== */
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.5;
+}
+
+/* ========================================
+   5. ELEMENTS
+======================================== */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* ========================================
+   6. LAYOUT
+======================================== */
+
+.container {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+}
+
+/* ========================================
+   7. COMPONENTS
+======================================== */
