@@ -95,7 +95,7 @@ select {
 
 header {
   padding: 2rem;
-  margin-bottom: 3rem;
+  /* margin-bottom: 3rem; */
 }
 
 header .wrapper {
@@ -175,4 +175,44 @@ nav {
   nav {
     display: none;
   }
+}
+
+/* ====================================
+  HERO SECTION
+=======================================*/
+
+.hero .container {
+  height: calc(100% - 110px);
+  text-align: center;
+  padding: 10%;
+}
+
+.hero .container h1 {
+  font-family: var(--title-font);
+  color: var(--bg--color);
+  font-size: 6rem;
+  font-weight: 200;
+  margin-bottom: 1rem;
+  text-transform: capitalize;
+}
+
+.hero .container p {
+  color: white;
+  line-height: var(--space-lg);
+  margin-bottom: 2rem;
+}
+
+.hero .container a {
+  text-transform: uppercase;
+  text-decoration: none;
+  background-color: #f7ba74;
+  color: #593e2e;
+  padding: 0.7rem 2rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.hero .container a:hover {
+  background-color: #fbc78b;
 }
