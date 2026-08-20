@@ -383,6 +383,40 @@ nav {
   font-family: var(--title-font);
 }
 
+.testimony-section {
+  min-height: 525px;
+  background-color: #f2e6d8;
+  display: flex;
+  background-image: url(assets/background-cover\ page.png);
+  background-size: cover;
+}
+
+.testimony-container {
+  min-height: auto;
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+img.profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #8c5b3e;
+}
+
+.testimony-description,
+.testimony-name {
+  font-family: var(--title-font);
+  font-weight: 100;
+  font-size: 2rem;
+}
+
 /*---------------------------
   Media Queries
 -----------------------------*/
