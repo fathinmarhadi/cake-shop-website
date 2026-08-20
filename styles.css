@@ -287,6 +287,66 @@ nav {
   color: var(--text-color);
 }
 
+.about .container {
+  min-height: 600px;
+  display: grid;
+  grid-template-columns: 400px 1fr;
+}
+
+.about .container img {
+  min-height: 100%;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #f2e6d8;
+  padding-left: 2rem;
+}
+
+.about-title {
+  font-size: 4rem;
+  font-family: var(--title-font);
+  margin-bottom: 1rem;
+  font-weight: 200;
+}
+
+.line-separator {
+  padding-block: 1rem;
+  margin-bottom: 1rem;
+}
+
+.line {
+  height: 5px;
+  width: 30%;
+  background-color: #f2e6d8;
+}
+
+.about-description {
+  line-height: var(--space-lg);
+  margin-bottom: 2rem;
+}
+
+.about-button {
+  text-transform: uppercase;
+  text-decoration: none;
+  background-color: #f7ba74;
+  color: #593e2e;
+  padding: clamp(0.6em, 0.55em + 0.5vw, 0.7em) clamp(1.2em, 1em + 2vw, 2em);
+  display: inline-block;
+  white-space: nowrap;
+  border-radius: 2em;
+  width: fit-content;
+  font-size: clamp(0.875rem, 0.839rem + 0.179vw, 1rem);
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.about-button:hover {
+  background-color: #fbc78b;
+}
+
 /*---------------------------
   Media Queries
 -----------------------------*/
