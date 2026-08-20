@@ -347,6 +347,42 @@ nav {
   background-color: #fbc78b;
 }
 
+.contact-section {
+  display: flex;
+  min-height: 375px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("assets/background-hero-section.jpg");
+  background-size: cover;
+  background-position: top;
+}
+
+.contact-container {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  color: #f2e6d8;
+}
+
+.contact-title {
+  font-size: 3rem;
+  font-family: var(--title-font);
+  font-weight: 200;
+}
+
+.contact-number {
+  text-decoration: none;
+  color: #f2e6d8;
+  font-size: 2rem;
+  font-weight: 100;
+  font-family: var(--title-font);
+}
+
 /*---------------------------
   Media Queries
 -----------------------------*/
